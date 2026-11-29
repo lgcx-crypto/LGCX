@@ -90,10 +90,47 @@ picture img { height: auto; }
 #passport, .mission-section, #ecosystem, #roadmap, #token, #faq { padding-block: var(--section); }
 #passport { padding-block: clamp(48px,5vw,76px); }
 .token-container, .mission-section, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
-.manifesto-copy { max-width: 65ch; line-height: 1.7; }
-#mission { scroll-margin-top: 24px; }
+#mission { scroll-margin-top: 24px; padding-block: var(--section); }
+.manifesto-opening {
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.manifesto-copy { max-width: 58ch; font-size: 17px; line-height: 1.65; }
 .manifesto-copy p + p { margin-top: 1em; }
-.manifesto-copy strong { color: var(--ink); }
+.manifesto-copy strong, .manifesto-ages span:last-child { color: var(--ink); }
+.manifesto-ages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 64px);
+  margin-block: clamp(32px, 4vw, 60px);
+  padding-block: clamp(24px, 3vw, 46px);
+  border-block: 1px solid var(--rule);
+  font: 450 clamp(21px, 2.05vw, 31px)/1.22 var(--display);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.manifesto-close p + p {
+  margin-top: 8px;
+  font: 500 clamp(28px, 2.9vw, 42px)/1.15 var(--display);
+  letter-spacing: -.05em;
+  color: var(--ink);
+}
+.manifesto-close strong { font-weight: 500; }
+@media (min-width: 861px) and (min-height: 650px) {
+  .manifesto-opening .section-header { position: sticky; top: 110px; }
+}
+@media (max-width: 860px) {
+  .manifesto-opening { grid-template-columns: minmax(0, 60ch); gap: 22px; }
+  .manifesto-opening h2 { max-width: 23ch; }
+  .manifesto-opening .subtitle { max-width: none; }
+  .manifesto-copy { max-width: none; font-size: 16px; }
+}
+@media (max-width: 650px) {
+  .manifesto-ages { grid-template-columns: 1fr; gap: 14px; font-size: 22px; }
+  .manifesto-ages span { max-width: 30ch; text-wrap: pretty; }
+}
 #how-it-works { border-top: 1px solid var(--rule); }
 .passport-entry { align-items: center; }
 .token-info p, .section-header .subtitle { max-width: 42ch; margin-top: 19px; }
