@@ -89,7 +89,7 @@ picture img { height: auto; }
 .stat-label, .phase { font: 400 12px/1.4 var(--mono); color: var(--muted); }
 #passport, .mission-section, #ecosystem, #roadmap, #token, #faq { padding-block: var(--section); }
 #passport { padding-block: clamp(48px,5vw,76px); }
-.token-container, .mission-section, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
+.token-container, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
 #mission { scroll-margin-top: 24px; padding-block: var(--section); }
 .manifesto-opening {
   display: grid;
@@ -131,7 +131,43 @@ picture img { height: auto; }
   .manifesto-ages { grid-template-columns: 1fr; gap: 14px; font-size: 22px; }
   .manifesto-ages span { max-width: 30ch; text-wrap: pretty; }
 }
-#how-it-works { border-top: 1px solid var(--rule); }
+#how-it-works { border-top: 1px solid var(--rule); scroll-margin-top: 64px; }
+#how-it-works .section-header {
+  display: grid;
+  grid-template-columns: minmax(0, .87fr) minmax(0, 1.13fr);
+  align-items: start;
+  gap: var(--gap);
+}
+#how-it-works h2 { font-size: clamp(34px, 3.2vw, 46px); letter-spacing: -.045em; }
+#how-it-works .subtitle {
+  max-width: 52ch;
+  margin: 0;
+  font-size: clamp(16px, 1.4vw, 18px);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.mission-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(24px, 3vw, 48px);
+  margin-top: clamp(40px, 4vw, 60px);
+}
+.mission-item { padding-top: 18px; border-top: 1px solid var(--rule); }
+.mission-item h3 { font-size: clamp(20px, 1.65vw, 24px); }
+.mission-item p {
+  max-width: 42ch;
+  margin-top: 8px;
+  color: var(--note);
+  font-size: 16px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+@media (max-width: 768px) {
+  #how-it-works .section-header, .mission-list { grid-template-columns: 1fr; }
+  #how-it-works .section-header { gap: 16px; }
+  .mission-list { margin-top: 32px; row-gap: 20px; }
+  .mission-item p { max-width: 56ch; margin-top: 6px; }
+}
 .passport-entry { align-items: center; }
 .token-info p, .section-header .subtitle { max-width: 42ch; margin-top: 19px; }
 .pilot-note, .privacy-note { font-size: 14px; color: var(--note); }
@@ -176,9 +212,9 @@ picture img { height: auto; }
 .pass-details span, .pass-details strong { display: block; font: 400 11px/1.5 'JetBrains Mono',monospace; }
 .pass-details span { color: #9ca3af; font-size: 10px; }
 .passport-entry .member-pass { justify-self: end; }
-.mission-item, .specs > div { display: grid; grid-template-columns: minmax(115px,.74fr) minmax(0,1.45fr); gap: 10px 24px; padding-block: 19px; border-top: 1px solid var(--rule); }
-.mission-list, .specs, .faq-list { border-bottom: 1px solid var(--rule); }
-.mission-item p,.role-card p,.timeline p,.specs,.feature dd { font-size: 15px; line-height: 1.65; }
+.specs > div { display: grid; grid-template-columns: minmax(115px,.74fr) minmax(0,1.45fr); gap: 10px 24px; padding-block: 19px; border-top: 1px solid var(--rule); }
+.specs, .faq-list { border-bottom: 1px solid var(--rule); }
+.role-card p,.timeline p,.specs,.feature dd { font-size: 15px; line-height: 1.65; }
 #ecosystem { padding-block: 0; }
 .ecosystem-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin-top: 30px; border-block: 1px solid var(--rule); }
 .role-card { padding: 22px clamp(16px,2vw,30px); }
@@ -243,7 +279,7 @@ footer { background: var(--deep); border-top: 1px solid var(--rule); }
   .hero-plate { width: 115%; align-self: start; margin-top: 12px; }
   .hero-plate img { width: 100%; }
   .hero .subtitle { margin-block: 20px; }
-  .mission-section, #faq, .token-container, #roadmap .container, .pass-intro { grid-template-columns: 1fr; gap: 26px; }
+  #faq, .token-container, #roadmap .container, .pass-intro { grid-template-columns: 1fr; gap: 26px; }
   .passport-entry .member-pass { justify-self: start; }
   .available-resources { grid-column: auto; }
   .passport-visual .member-pass { margin: 0; }
@@ -269,7 +305,7 @@ footer { background: var(--deep); border-top: 1px solid var(--rule); }
   .stat-item:first-child .stat-num { font-size: 30px; }
   .stat-label { font-size: 11px; }
   #passport { padding-block: 40px; }
-  .mission-item,.specs > div,.timeline-content,.ecosystem-grid,.feature-list { grid-template-columns: 1fr; }
+  .specs > div,.timeline-content,.ecosystem-grid,.feature-list { grid-template-columns: 1fr; }
   .role-card,.role-card + .role-card { border-left: 0; padding: 18px 0; }
   .role-card + .role-card { border-top: 1px solid var(--rule); }
   .role-title { margin-bottom: 6px; }
