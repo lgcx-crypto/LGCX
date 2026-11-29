@@ -87,9 +87,14 @@ picture img { height: auto; }
 .stat-item + .stat-item { border-left: 1px solid var(--rule); }
 .stat-num { font-size: clamp(24px,2.6vw,38px); font-weight: 500; line-height: 1.1; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
 .stat-label, .phase { font: 400 12px/1.4 var(--mono); color: var(--muted); }
-#passport, #mission, #ecosystem, #roadmap, #token, #faq { padding-block: var(--section); }
+#passport, .mission-section, #ecosystem, #roadmap, #token, #faq { padding-block: var(--section); }
 #passport { padding-block: clamp(48px,5vw,76px); }
-.token-container, #mission, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
+.token-container, .mission-section, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
+.manifesto-copy { max-width: 65ch; line-height: 1.7; }
+#mission { scroll-margin-top: 24px; }
+.manifesto-copy p + p { margin-top: 1em; }
+.manifesto-copy strong { color: var(--ink); }
+#how-it-works { border-top: 1px solid var(--rule); }
 .passport-entry { align-items: center; }
 .token-info p, .section-header .subtitle { max-width: 42ch; margin-top: 19px; }
 .pilot-note, .privacy-note { font-size: 14px; color: var(--note); }
@@ -201,7 +206,7 @@ footer { background: var(--deep); border-top: 1px solid var(--rule); }
   .hero-plate { width: 115%; align-self: start; margin-top: 12px; }
   .hero-plate img { width: 100%; }
   .hero .subtitle { margin-block: 20px; }
-  #mission, #faq, .token-container, #roadmap .container, .pass-intro { grid-template-columns: 1fr; gap: 26px; }
+  .mission-section, #faq, .token-container, #roadmap .container, .pass-intro { grid-template-columns: 1fr; gap: 26px; }
   .passport-entry .member-pass { justify-self: start; }
   .available-resources { grid-column: auto; }
   .passport-visual .member-pass { margin: 0; }
