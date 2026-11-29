@@ -88,7 +88,7 @@ picture img { height: auto; }
 .stat-num { font-size: clamp(24px,2.6vw,38px); font-weight: 500; line-height: 1.1; letter-spacing: -.045em; font-variant-numeric: tabular-nums; }
 .stat-label, .phase { font: 400 12px/1.4 var(--mono); color: var(--muted); }
 #passport, #mission, #ecosystem, #roadmap, #token, #faq { padding-block: var(--section); }
-#passport { padding-block: clamp(48px,5vw,76px); border-bottom: 1px solid var(--rule); }
+#passport { padding-block: clamp(48px,5vw,76px); }
 .token-container, #mission, #faq { display: grid; grid-template-columns: minmax(0,.87fr) minmax(0,1.13fr); gap: var(--gap); align-items: start; }
 .passport-entry { align-items: center; }
 .token-info p, .section-header .subtitle { max-width: 42ch; margin-top: 19px; }
@@ -137,7 +137,7 @@ picture img { height: auto; }
 .mission-item, .specs > div { display: grid; grid-template-columns: minmax(115px,.74fr) minmax(0,1.45fr); gap: 10px 24px; padding-block: 19px; border-top: 1px solid var(--rule); }
 .mission-list, .specs, .faq-list { border-bottom: 1px solid var(--rule); }
 .mission-item p,.role-card p,.timeline p,.specs,.feature dd { font-size: 15px; line-height: 1.65; }
-#ecosystem { padding-top: 0; }
+#ecosystem { padding-block: 0; }
 .ecosystem-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); margin-top: 30px; border-block: 1px solid var(--rule); }
 .role-card { padding: 22px clamp(16px,2vw,30px); }
 .role-card + .role-card { border-left: 1px solid var(--faint-rule); }
