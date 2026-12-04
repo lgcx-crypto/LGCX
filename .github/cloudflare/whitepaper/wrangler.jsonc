@@ -1,0 +1,10 @@
+{
+  "name": "lgcx-canonical-whitepaper",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "https://lgcx.org/LGCX-Whitepaper.pdf", "zone_name": "lgcx.org" }
+  ]
+}
