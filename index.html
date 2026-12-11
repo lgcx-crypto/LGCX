@@ -30,8 +30,9 @@
   </script>
 
   <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="layout.css?v=85a829ca30ba">
-  <script defer src="navigation.js"></script>
+  <link rel="stylesheet" href="layout.css?v=85a829ca30ba" integrity="sha384-nBMUcqegNFP1Vco9Ih7oVgtyYQo9If57clLZlv5wAKwK5N0wobwunzjuD/jkhseA">
+  <script defer src="navigation.js?v=74a36bfd19d5" integrity="sha384-oGzaM/Ky1w8GTxyvwm7wAn9Wx5T5EuxGRN9oqOMHopMU29DGQ4B2hZBHRCDJ8Sxj"></script>
+  <script defer src="home.js?v=8a099a4fda7d" integrity="sha384-H7W9GESq4VWZtCaiGFe3Ci/NLVg3VTpkf6O3doKgWbwuuCHQc3TiRs4/9KBdQJUA"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -344,65 +345,5 @@
       </div>
     </div>
   </footer>
-
-  <script>
-    // Copy Address
-    const copyAddressButton = document.getElementById('copyAddress');
-    const copyStatus = document.getElementById('copyStatus');
-    const copyHint = document.getElementById('copyHint');
-
-    async function copyAddr() {
-      const addr = copyAddressButton.querySelector('.address-value').textContent;
-      try {
-        await navigator.clipboard.writeText(addr);
-        copyStatus.textContent = 'Contract address copied.';
-        copyHint.textContent = 'Copied';
-      } catch (error) {
-        copyStatus.textContent = 'Copy failed. Select and copy the address manually.';
-        copyHint.textContent = 'Copy unavailable';
-      }
-
-      window.setTimeout(() => {
-        copyHint.textContent = 'Copy address';
-      }, 1800);
-    }
-
-    copyAddressButton.addEventListener('click', copyAddr);
-
-    // FAQ Logic
-    document.querySelectorAll('.faq-question').forEach(button => {
-      button.addEventListener('click', () => {
-        const item = button.closest('.faq-item');
-        const answer = document.getElementById(button.getAttribute('aria-controls'));
-        const isOpen = button.getAttribute('aria-expanded') === 'true';
-        button.setAttribute('aria-expanded', String(!isOpen));
-        answer.hidden = isOpen;
-        item.classList.toggle('active', !isOpen);
-        button.querySelector('span').textContent = isOpen ? '+' : '-';
-      });
-    });
-
-// Market Cap display
-const MARKET_CAP_THRESHOLD_USD = 20000000;
-
-function formatMarketCapUSD(totalMarketCapUsd) {
-  if (typeof totalMarketCapUsd !== 'number' || !isFinite(totalMarketCapUsd) || totalMarketCapUsd < 0) return '—';
-  if (totalMarketCapUsd <= MARKET_CAP_THRESHOLD_USD) return '≤ $20,000,000';
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(totalMarketCapUsd);
-}
-
-// You (or another script) can call: setMarketCapUSD(12345678)
-function setMarketCapUSD(totalMarketCapUsd) {
-  const el = document.getElementById('marketCapValue');
-  if (!el) return;
-  el.textContent = formatMarketCapUSD(totalMarketCapUsd);
-}
-
-// Use a verified value when one is supplied. Otherwise retain the owner-provided threshold label.
-if (typeof window.totalMarketCapUsd === 'number') {
-  setMarketCapUSD(window.totalMarketCapUsd);
-}
-
-  </script>
 </body>
 </html>
