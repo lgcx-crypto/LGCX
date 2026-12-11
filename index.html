@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Longevity Cash (LGCX) · v1.3</title>
+  <title>Longevity Cash (LGCX)</title>
   <meta name="description" content="Longevity Cash (LGCX) is a capped-supply ERC-20 digital asset on Base for the longevity economy.">
   <link rel="canonical" href="https://lgcx.org/">
-  <meta name="theme-color" content="#111827">
+  <meta name="theme-color" content="#08111f">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Longevity Cash">
@@ -30,9 +30,9 @@
   </script>
 
   <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="layout.css?v=85a829ca30ba" integrity="sha384-nBMUcqegNFP1Vco9Ih7oVgtyYQo9If57clLZlv5wAKwK5N0wobwunzjuD/jkhseA">
-  <script defer src="navigation.js?v=74a36bfd19d5" integrity="sha384-oGzaM/Ky1w8GTxyvwm7wAn9Wx5T5EuxGRN9oqOMHopMU29DGQ4B2hZBHRCDJ8Sxj"></script>
-  <script defer src="home.js?v=8a099a4fda7d" integrity="sha384-H7W9GESq4VWZtCaiGFe3Ci/NLVg3VTpkf6O3doKgWbwuuCHQc3TiRs4/9KBdQJUA"></script>
+  <link rel="stylesheet" href="layout.css?v=4940e566b808" integrity="sha384-jBjYDrjrMPFABueYwGOgaCIrsjYaCzSkQcYD4ONp6IIpbQ/d3rhkjBENxjMAcISq">
+  <script defer src="navigation.js?v=39e335c28a1d" integrity="sha384-6nc4WkO8ubXpVlOsbY2SyYcwkDhlJs09u7X41MQpMFoVehhgfHFPdzTS3awxCksT"></script>
+  <script defer src="home.js?v=67e14cb8d01e" integrity="sha384-LFvMSE/vjd+lfPapc797YeKVx1OjrTAX9sfjQ0oBoe1S+HIwucFGLk2YRrfpGgRW"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -41,9 +41,9 @@
     <div class="container">
       <nav aria-label="Primary navigation">
         <a href="index.html" class="brand" aria-label="LGCX homepage">
-          <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-            <circle cx="32" cy="32" r="24" stroke="#9ca3af" stroke-width="4"/>
-            <path d="M26 20 V42 H40" stroke="#f9fafb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+            <circle cx="17" cy="17" r="17" fill="currentColor"/>
+            <path d="M13 8v17h11v-4h-7V8z" fill="#08111f"/>
           </svg>
           <span class="logo-text">LGCX</span>
         </a>
@@ -69,29 +69,47 @@
       <div class="container">
         <div class="hero-copy">
           <h1 id="hero-title">LGCX</h1>
-          <p class="subtitle">The Digital Asset for the Longevity Economy</p>
+          <p class="subtitle">The Digital Asset for the<br> Longevity Economy</p>
           <div class="cta-group">
-            <a href="LGCX-Whitepaper.pdf?v=3daa87d7f152" class="btn-primary" target="_blank" rel="noopener">Read the whitepaper</a>
+            <a href="LGCX-Whitepaper.pdf?v=3daa87d7f152" class="btn-primary" target="_blank" rel="noopener">
+              <svg width="19" height="21" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M3 1.5h9l5 5v14H3zM12 2v5h5"/>
+              </svg>
+              Read the whitepaper
+            </a>
             <a href="passport.html" class="btn-secondary">Explore Passport</a>
           </div>
         </div>
-        <div class="hero-plate" aria-hidden="true"><picture>
-            <source type="image/avif" srcset="assets/saddle-surface-480.avif 480w, assets/saddle-surface-768.avif 768w, assets/saddle-surface-1200.avif 1200w" sizes="(max-width: 640px) 95vw, (max-width: 1100px) 52vw, 660px">
-            <img src="assets/saddle-surface-768.webp" srcset="assets/saddle-surface-480.webp 480w, assets/saddle-surface-768.webp 768w, assets/saddle-surface-1200.webp 1200w" sizes="(max-width: 640px) 95vw, (max-width: 1100px) 52vw, 660px" width="1200" height="900" alt="" decoding="async" fetchpriority="high">
-          </picture></div>
+        <div class="hero-plate" aria-hidden="true">
+          <img src="assets/infinity-1536.webp" srcset="assets/infinity-768.webp 768w, assets/infinity-1536.webp 1536w"
+               sizes="(max-width: 700px) 100vw, (max-width: 1350px) 68vw, 912px"
+               width="1536" height="1024" alt="" fetchpriority="high">
+        </div>
         <div class="stats-bar">
-          <div class="stat-item">
-            <span class="stat-num" id="marketCapValue" aria-live="polite">&le; $20,000,000</span>
-            <span class="stat-label">Current Market Cap</span>
-          </div>
-          <div class="stat-item">
+          <a class="stat-item" href="#token">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="m2 13 22-10 22 10-22 10zM10 20l-8 4 22 10 22-10-8-4M10 31l-8 4 22 10 22-10-8-4"/>
+            </svg>
+            <span class="stat-num">1 billion</span>
+            <span class="stat-label">Supply cap (LGCX)</span>
+          </a>
+          <a class="stat-item" href="#how-it-works">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 18v8L9 34m15-8 15 8"/>
+              <g id="cube"><path d="m24 2 7 4v8l-7 4-7-4V6zM17 6l7 4 7-4m-7 4v8"/></g>
+              <use href="#cube" x="-15" y="28"/><use href="#cube" x="15" y="28"/>
+            </svg>
             <span class="stat-num">Base</span>
             <span class="stat-label">Network (L2)</span>
-          </div>
-          <div class="stat-item">
+          </a>
+          <a class="stat-item" href="#ecosystem">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="21"/><ellipse cx="24" cy="24" rx="10" ry="21"/>
+              <path d="M24 3v42M3 24h42M7 12h34M7 36h34"/>
+            </svg>
             <span class="stat-num">GLN</span>
-            <span class="stat-label">Origin Network</span>
-          </div>
+            <span class="stat-label">Origin network</span>
+          </a>
         </div>
       </div>
     </section>
